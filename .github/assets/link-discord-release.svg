@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="26" viewBox="0 0 73.72 26" role="img" aria-label="v4.0.4">
+  <defs>
+    <linearGradient id="pill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#18253c"/><stop offset="1" stop-color="#0b1422"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".36"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".04"/>
+    </linearGradient>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="24" y2="24">
+      <stop offset="0" stop-color="#7bead2"/><stop offset="1" stop-color="#7fb2ff"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".075"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x=".7" y=".7" width="72.32" height="24.6" rx="12.3" fill="url(#pill)"/>
+  <rect x=".7" y=".7" width="72.32" height="24.6" rx="12.3" fill="url(#top)"/>
+  <rect x=".7" y=".7" width="72.32" height="24.6" rx="12.3" fill="none" stroke="url(#edge)" stroke-width="1.3"/>
+  <g transform="translate(9.0,6.0) scale(0.5833)" fill="none" stroke="#63e0c7" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" opacity=".14"><path d="M3.8 4h7.4l9 9-7.3 7.3-9.1-9.1z"/><circle cx="7.8" cy="8" r="1"/></g><g transform="translate(9.0,6.0) scale(0.5833)" fill="none" stroke="#ffb84e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.8 4h7.4l9 9-7.3 7.3-9.1-9.1z"/><circle cx="7.8" cy="8" r="1"/></g>
+  <g transform="translate(29.00,17.12)" fill="#e2ebf8"><path transform="translate(0.00,0) scale(0.01160,-0.01160)" d="M288.00 102.00 444.00 551.00H565.00L355.00 0.00H219.00L10.00 551.00H132.00Z"/><path transform="translate(6.68,0) scale(0.01160,-0.01160)" d="M46.00 152.00V238.00L382.00 720.00H520.00V251.00H613.00V152.00H520.00V0.00H408.00V152.00ZM413.00 604.00 177.00 251.00H413.00Z"/><path transform="translate(14.19,0) scale(0.01160,-0.01160)" d="M48.00 66.00Q48.00 97.00 69.00 118.00Q90.00 139.00 121.00 139.00Q151.00 139.00 172.00 118.00Q193.00 97.00 193.00 66.00Q193.00 35.00 172.00 14.00Q151.00 -7.00 121.00 -7.00Q90.00 -7.00 69.00 14.00Q48.00 35.00 48.00 66.00Z"/><path transform="translate(16.98,0) scale(0.01160,-0.01160)" d="M320.00 742.00Q463.00 742.00 521.50 644.50Q580.00 547.00 580.00 374.00Q580.00 199.00 521.50 100.50Q463.00 2.00 320.00 2.00Q177.00 2.00 118.50 100.50Q60.00 199.00 60.00 374.00Q60.00 547.00 118.50 644.50Q177.00 742.00 320.00 742.00ZM320.00 638.00Q257.00 638.00 225.00 602.50Q193.00 567.00 182.50 511.00Q172.00 455.00 172.00 374.00Q172.00 290.00 182.00 233.00Q192.00 176.00 224.50 141.00Q257.00 106.00 320.00 106.00Q383.00 106.00 415.50 141.00Q448.00 176.00 458.00 233.00Q468.00 290.00 468.00 374.00Q468.00 455.00 457.50 511.00Q447.00 567.00 415.00 602.50Q383.00 638.00 320.00 638.00Z"/><path transform="translate(24.42,0) scale(0.01160,-0.01160)" d="M48.00 66.00Q48.00 97.00 69.00 118.00Q90.00 139.00 121.00 139.00Q151.00 139.00 172.00 118.00Q193.00 97.00 193.00 66.00Q193.00 35.00 172.00 14.00Q151.00 -7.00 121.00 -7.00Q90.00 -7.00 69.00 14.00Q48.00 35.00 48.00 66.00Z"/><path transform="translate(27.21,0) scale(0.01160,-0.01160)" d="M46.00 152.00V238.00L382.00 720.00H520.00V251.00H613.00V152.00H520.00V0.00H408.00V152.00ZM413.00 604.00 177.00 251.00H413.00Z"/></g>
+</svg>

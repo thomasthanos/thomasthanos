@@ -34,6 +34,8 @@ G = {
  "archive":  '<rect x="2.8" y="4.2" width="18.4" height="4.4" rx="1.4"/><path d="M4.6 8.6v9a2 2 0 002 2h10.8a2 2 0 002-2v-9"/><path d="M9.8 12.4h4.4"/>',
  "mail":     '<rect x="2.8" y="5.2" width="18.4" height="13.6" rx="2.4"/><path d="M3.4 7l8.6 6 8.6-6"/>',
  "code":     '<path d="M9 6.6L3.7 12 9 17.4"/><path d="M15 6.6L20.3 12 15 17.4"/>',
+ "tag":      '<path d="M3.8 4h7.4l9 9-7.3 7.3-9.1-9.1z"/><circle cx="7.8" cy="8" r="1"/>',
+ "key":      '<circle cx="8.2" cy="9" r="4.3"/><path d="m11.3 12.1 8.3 8.3m-2.7-2.7 2.8-2.8"/>',
  "clock":    '<circle cx="12" cy="12" r="8.7"/><path d="M12 6.9V12l3.4 2"/>',
  "bolt":     '<path d="M13.3 2.6L4.7 13.6h6.1L10.2 21.4l8.6-11h-6.1z"/>',
  "activity": '<path d="M2.8 12.4h4.1l2.7-7.1 4.3 12 2.5-4.9h4.8"/>',
@@ -116,9 +118,14 @@ def badge(fname, label, value, accent):
 
 
 # ══════════════════════════════════════════════════ nav buttons
-def button(fname, label, gname):
-    H, R, fs = 38.0, 19.0, 14.2
-    padL, ico, gap, padR = 16.0, 17.0, 9.5, 18.0
+def button(fname, label, gname, *, compact=False, accent=None):
+    if compact:
+        H, fs = 26.0, 11.6
+        padL, ico, gap, padR = 9.0, 14.0, 6.0, 10.0
+    else:
+        H, fs = 38.0, 14.2
+        padL, ico, gap, padR = 16.0, 17.0, 9.5, 18.0
+    R = H / 2
     lab, lw = text_path(label, F_MED, fs, 0.0)
     x_lab = padL + ico + gap
     W = x_lab + lw + padR
@@ -131,7 +138,7 @@ def button(fname, label, gname):
 {defs_pill(extra=top)}  <rect x=".7" y=".7" width="{W-1.4:.2f}" height="{H-1.4:.1f}" rx="{R-.7:.1f}" fill="url(#pill)"/>
   <rect x=".7" y=".7" width="{W-1.4:.2f}" height="{H-1.4:.1f}" rx="{R-.7:.1f}" fill="url(#top)"/>
   <rect x=".7" y=".7" width="{W-1.4:.2f}" height="{H-1.4:.1f}" rx="{R-.7:.1f}" fill="none" stroke="url(#edge)" stroke-width="1.3"/>
-  {glyph(gname, padL, (H-ico)/2, ico, sw=2.2)}
+  {glyph(gname, padL, (H-ico)/2, ico, stroke=accent or "url(#ink)", sw=2.2)}
   <g transform="translate({x_lab:.2f},{by:.2f})" fill="#e2ebf8">{lab}</g>
 </svg>
 '''
@@ -360,10 +367,8 @@ def featured_assets():
     projects = [
         ("extensions", "puzzle", MINT),
         ("mylife", "toolbox", AMBER),
-        ("steam", "gamepad", SKY),
         ("discord", "archive", ROSE),
         ("tracker", "clock", MINT),
-        ("gta", "globe", SKY),
     ]
     for name, glyph_name, accent in projects:
         icon(name, glyph_name, accent=accent, pad=False, prefix="proj")
@@ -384,6 +389,22 @@ def featured_assets():
     return row, width
 
 
+def featured_links():
+    links = [
+        ("repository", "Repository", "code", MINT),
+        ("chrome", "Chrome", "globe", None),
+        ("firefox", "Firefox", "globe", None),
+        ("peak", "Peak data", "stats", None),
+        ("myle-passwords", "MYLE Passwords", "key", None),
+        ("nexus-release", "v4.1.7", "tag", AMBER),
+        ("myle-release", "v13.1.8", "tag", AMBER),
+        ("tracker-release", "v8.4.2", "tag", AMBER),
+        ("discord-release", "v4.0.4", "tag", AMBER),
+    ]
+    for name, label, glyph_name, accent in links:
+        button(f"link-{name}.svg", label, glyph_name, compact=True, accent=accent)
+
+
 # ══════════════════════════════════════════════════ build everything
 if __name__ == "__main__":
     for name, glyph_name in [("build", "build"), ("stack", "stack"),
@@ -391,6 +412,7 @@ if __name__ == "__main__":
         icon(name, glyph_name)
 
     row, sw = featured_assets()
+    featured_links()
 
     buttons = [("btn-website.svg",  "Website",  "globe"),
                ("btn-projects.svg", "Projects", "puzzle"),
