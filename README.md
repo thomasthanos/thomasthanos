@@ -2,9 +2,9 @@
 
 <img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/banner-profile.svg?v=20261020" alt="Thomas Thanos — Kolokithes A.E.">
 
-[![4 extensions shipped](https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/badge-extensions.svg?v=20261020)](https://github.com/thomasthanos/an1me-extensions)
-[![NexusMods Bypass — 39K+ users](https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/badge-users.svg?v=20261020)](https://github.com/thomasthanos/nexusmods-bypass)
-[![3 desktop apps](https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/badge-apps.svg?v=20261020)](https://github.com/thomasthanos?tab=repositories)
+[![NexusMods Bypass — 63K peak weekly Chrome users](https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/badge-users.svg?v=20261219)](https://github.com/thomasthanos/nexusmods-bypass)
+[![An1me.to Tracker for browsers and iPhone](https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/badge-extensions.svg?v=20261219)](https://github.com/thomasthanos/An1me-Tracker)
+[![MYLE Windows toolkit](https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/badge-apps.svg?v=20261219)](https://github.com/thomasthanos/MYLE)
 <br>
 [![Website](https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/btn-website.svg?v=20261020)](https://me.thomast.uk)
 [![Projects](https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/btn-projects.svg?v=20261020)](https://me.thomast.uk/projects)
@@ -22,7 +22,7 @@ them forever, which is the part nobody warns you about.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/stats-strip.svg?v=20261020" alt="39K+ users · 4 extensions · 3 desktop apps · 100% source available">
+<img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/stats-strip.svg?v=20261219" alt="NexusMods Bypass · 63K peak weekly Chrome users · 18.7K weekly Chrome users · 2,029 average daily Firefox users · 188 GitHub stars">
 
 </div>
 
@@ -30,62 +30,92 @@ them forever, which is the part nobody warns you about.
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/proj-extensions.svg?v=20261020" width="40">
+<img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/proj-extensions.svg?v=20261020" width="40" alt="">
 
 **NexusMods Bypass**
 
-Manifest V3 extension for Chrome, Firefox & Edge. No trackers, no ads, no telemetry — and the whole
-source is public, so you can check rather than take my word for it.
+Queue Nexus Mods collections in your browser or Vortex, resume interrupted runs, and download
+only the files that changed between collection revisions. Available for Chrome, Firefox and Edge.
 
-`JavaScript` `Manifest V3` · **39K+ Chrome users** · **★ 142** · **4.84/5**
+`JavaScript` `Manifest V3` · [**v4.1.7**](https://github.com/thomasthanos/nexusmods-bypass/releases/tag/4.1.7)
 
-<sub>20 Oct 2026: 39,972 Chrome users from the developer dashboard; stars from GitHub. Latest GitHub release: 3.1.9; the submitted store update is under review.</sub>
+<sub>Chrome Developer Dashboard reported 18.7K weekly users in the 30-day view ending 17 Dec 2026. The historical peak was 62,652 weekly users on 22 Oct 2026. As of 19 Dec 2026, Chrome was rated 4.9/5 (89 ratings) and Firefox reported 2,029 average daily users.</sub>
 
-[→ View repository](https://github.com/thomasthanos/nexusmods-bypass)
+[→ View repository](https://github.com/thomasthanos/nexusmods-bypass) · [Chrome](https://chromewebstore.google.com/detail/nexusmods-bypass/chfghiknjhpcncpcjopglefnckckdlpj) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/nexusmods-bypass/) · [Peak data](https://me.thomast.uk/projects/nexusmods-bypass)
 
 </td>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/proj-mylife.svg?v=20261020" width="40">
+<img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/proj-mylife.svg?v=20261020" width="40" alt="">
 
 **Make Your Life Easier**
 
-Password manager, system cleanup, one-click installer. Built because running the same three
-maintenance chores by hand every month is not a personality.
+Windows toolkit for one-click app installs, game-save and project backups, system cleanup,
+and maintenance. The password vault pairs with the MYLE Passwords browser extension.
 
-`Tauri 2` `Svelte 5` `TypeScript` `Rust` · **verified updates** · **v10.0.6**
+`Tauri 2` `Svelte 5` `TypeScript` `Rust` · [**v13.1.8**](https://github.com/thomasthanos/MYLE/releases/tag/v13.1.8)
 
-[→ View repository](https://github.com/thomasthanos/MYLE)
+[→ View repository](https://github.com/thomasthanos/MYLE) · [MYLE Passwords](https://chromewebstore.google.com/detail/myle-passwords/mifjffbnaeeljjfboiglbcoaokgdilca)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/proj-steam.svg?v=20261020" width="40">
+<img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/proj-tracker.svg?v=20261219" width="40" alt="">
+
+**An1me.to Tracker**
+
+Tracks watched episodes, resumes playback at the saved timestamp, and keeps a searchable
+library with optional sync. Available for desktop browsers and iPhone Safari.
+
+`JavaScript` `Manifest V3` `Swift` · [**v8.4.2**](https://github.com/thomasthanos/An1me-Tracker/releases/tag/tracker-v8.4.2)
+
+[→ View repository](https://github.com/thomasthanos/An1me-Tracker) · [Chrome](https://chromewebstore.google.com/detail/an1meto-tracker/gilapmpjgicjledlmpgiakofhodfifbl)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/proj-discord.svg?v=20261020" width="40" alt="">
+
+**Discord Package Viewer**
+
+Turns a Discord export into a self-contained, offline HTML archive with message search, charts,
+and a word cloud. Now you can finally find the nonsense you typed at 3am in 2021.
+
+`Python` `HTML` `JavaScript` · [**v4.0.4**](https://github.com/thomasthanos/discord_package_viewer/releases/tag/4.0.4)
+
+[→ View repository](https://github.com/thomasthanos/discord_package_viewer)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/proj-steam.svg?v=20261020" width="40" alt="">
 
 **Steam Idler**
 
 Achievement manager and game idler. For the achievements you earned emotionally but never quite
 managed technically.
 
-`TypeScript` · **Steam**
+`TypeScript` `Electron` · [**v3.0.5**](https://github.com/thomasthanos/steam-idler/releases/tag/v3.0.5)
 
 [→ View repository](https://github.com/thomasthanos/steam-idler)
 
 </td>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/proj-discord.svg?v=20261020" width="40">
+<img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/proj-gta.svg?v=20261219" width="40" alt="">
 
-**Discord Package Viewer**
+**GTA Academy**
 
-Turns a Discord export into an offline HTML archive with full search. Now you can finally find the
-nonsense you typed at 3am in 2021.
+A vehicle durability wiki for GTA V, built from in-game testing. Look up vehicles and compare
+their resistance to different types of damage.
 
-`Python` `HTML` · **no server**
+`HTML` `CSS` `JavaScript`
 
-[→ View repository](https://github.com/thomasthanos/discord_package_viewer)
+[→ View project](https://me.thomast.uk/projects/gta-academy)
 
 </td>
 </tr>
@@ -103,17 +133,13 @@ nonsense you typed at 3am in 2021.
 
 ## <img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/icon-bolt.svg?v=20261020" width="22" align="middle"> Currently Building
 
-**An1me.to Tracker** <img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/status-inprogress.svg?v=20261020" align="middle"><br>
-Tracks episodes, resumes where you stopped and shouts when something new airs. Because remembering
-which episode you were on is apparently too much to ask of a grown adult.
+**[Touch 0.2](https://me.thomast.uk/projects/touch-screen-app)** <img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/status-inprogress.svg?v=20261020" align="middle" alt="In development"><br>
+A Windows dashboard for a secondary touchscreen, with quick controls and a game mode that keeps
+focus on the active game.
 
-**Windows utilities** <img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/status-active.svg?v=20261020" align="middle"><br>
-Small desktop tools that remove repetitive Windows chores — mostly so I never have to open Disk
-Cleanup with my own hands again.
-
-**Experiments** <img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/status-lab.svg?v=20261020" align="middle"><br>
-Browser automation, Discord tooling, and whatever seemed like a brilliant idea at 04:00. Some of it
-even survives until morning.
+**[Glass Player](https://me.thomast.uk/projects/glass-player)** <img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/status-lab.svg?v=20261020" align="middle" alt="Experiment"><br>
+A portable Windows media player for local files, with episode playlists, playback resume and
+automatic subtitle matching.
 
 <img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/divider.svg?v=20261020" width="100%" alt="">
 
@@ -126,7 +152,5 @@ even survives until morning.
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/snake.svg?v=20261020" />
   <img alt="Contribution graph" src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/snake.svg?v=20261020" />
 </picture>
-
-<sub><b>39,972 Chrome users. 142 stars on NexusMods Bypass. Still building things that save clicks.</b></sub>
 
 </div>
