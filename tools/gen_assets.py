@@ -323,8 +323,9 @@ def strip_stats(fname, cells, accent=MINT):
         if i < len(cells) - 1:
             parts.append(f'<path d="M{x+colw[i]+GAP/2:.2f} 24V66" stroke="#ffffff" stroke-opacity=".10" stroke-width="1"/>')
         x += colw[i] + GAP
+    summary = " · ".join(f"{value} {label}" for value, label in cells)
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W:.0f}" height="{H:.0f}" '
-           f'viewBox="0 0 {W:.2f} {H:.0f}" role="img" aria-label="At a glance">\n'
+           f'viewBox="0 0 {W:.2f} {H:.0f}" role="img" aria-label="{esc(summary)}">\n'
            f'{card_defs(accent)}{card_frame(W, H, R)}\n'
            + "\n".join("  " + p for p in parts) + "\n</svg>\n")
     write(fname, svg)
@@ -355,35 +356,47 @@ def divider():
     return write("divider.svg", svg)
 
 
+def featured_assets():
+    projects = [
+        ("extensions", "puzzle", MINT),
+        ("mylife", "toolbox", AMBER),
+        ("steam", "gamepad", SKY),
+        ("discord", "archive", ROSE),
+        ("tracker", "clock", MINT),
+        ("gta", "globe", SKY),
+    ]
+    for name, glyph_name, accent in projects:
+        icon(name, glyph_name, accent=accent, pad=False, prefix="proj")
+
+    chrome_peak = "63K"
+    badges = [
+        ("badge-users.svg", "NexusMods Bypass", f"{chrome_peak} weekly Chrome peak", AMBER),
+        ("badge-extensions.svg", "An1me.to Tracker", "browser & iPhone", MINT),
+        ("badge-apps.svg", "MYLE", "Windows toolkit", SKY),
+    ]
+    row = sum(badge(*b) for b in badges) + 4 * (len(badges) - 1)
+    width = strip_stats("stats-strip.svg", [
+        (chrome_peak, "Chrome weekly peak"),
+        ("18.7K", "Chrome weekly users"),
+        ("2,029", "Firefox daily users"),
+        ("188", "GitHub stars"),
+    ])
+    return row, width
+
+
 # ══════════════════════════════════════════════════ build everything
 if __name__ == "__main__":
-    made = []
+    for name, glyph_name in [("build", "build"), ("stack", "stack"),
+                             ("bolt", "bolt"), ("activity", "activity")]:
+        icon(name, glyph_name)
 
-    # section icons — Featured Projects / Tech Stack / Currently Building / GitHub Activity
-    for n, g in [("build", "build"), ("stack", "stack"),
-                 ("bolt", "bolt"), ("activity", "activity")]:
-        made.append(icon(n, g))
-
-    # project icons — alone in a table cell, so no inline padding
-    for n, g, a in [("extensions", "puzzle", MINT), ("mylife", "toolbox", AMBER),
-                    ("steam", "gamepad", SKY), ("discord", "archive", ROSE)]:
-        made.append(icon(n, g, accent=a, pad=False, prefix="proj"))
-
-    badges = [("badge-extensions.svg", "extensions", "4 shipped", MINT),
-              ("badge-users.svg",      "nexusmods bypass", "17k+ users", AMBER),
-              ("badge-apps.svg",       "desktop apps", "3", SKY)]
-    row = sum(badge(*b) for b in badges) + 4 * (len(badges) - 1)
+    row, sw = featured_assets()
 
     buttons = [("btn-website.svg",  "Website",  "globe"),
                ("btn-projects.svg", "Projects", "puzzle"),
                ("btn-paypal.svg",   "PayPal",   "heart"),
                ("btn-revolut.svg",  "Revolut",  "heart")]
     brow = sum(button(*b) for b in buttons) + 4 * (len(buttons) - 1)
-
-    # "100% open source" would contradict the extensions LICENCE, which is
-    # explicitly source-available. "source available" is the accurate claim.
-    sw = strip_stats("stats-strip.svg", [("17K+", "users"), ("4", "extensions"),
-                                         ("3", "desktop apps"), ("100%", "source available")])
 
     stw, sth = stack_card("stack.svg", [
         ("Languages",      [("TypeScript", "#3178c6"), ("JavaScript", "#f7df1e"),
