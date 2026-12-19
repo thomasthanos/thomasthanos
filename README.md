@@ -37,11 +37,16 @@ them forever, which is the part nobody warns you about.
 Queue Nexus Mods collections in your browser or Vortex, resume interrupted runs, and download
 only the files that changed between collection revisions. Available for Chrome, Firefox and Edge.
 
-`JavaScript` `Manifest V3` · [**v4.1.7**](https://github.com/thomasthanos/nexusmods-bypass/releases/tag/4.1.7)
+`JavaScript` `Manifest V3` <a href="https://github.com/thomasthanos/nexusmods-bypass/releases/tag/4.1.7"><img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/link-nexus-release.svg" alt="Release v4.1.7" align="middle"></a>
 
 <sub>Chrome Developer Dashboard reported 18.7K weekly users in the 30-day view ending 17 Dec 2026. The historical peak was 62,652 weekly users on 22 Oct 2026. As of 19 Dec 2026, Chrome was rated 4.9/5 (89 ratings) and Firefox reported 2,029 average daily users.</sub>
 
-[→ View repository](https://github.com/thomasthanos/nexusmods-bypass) · [Chrome](https://chromewebstore.google.com/detail/nexusmods-bypass/chfghiknjhpcncpcjopglefnckckdlpj) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/nexusmods-bypass/) · [Peak data](https://me.thomast.uk/projects/nexusmods-bypass)
+<p>
+  <a href="https://github.com/thomasthanos/nexusmods-bypass"><img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/link-repository.svg" alt="View NexusMods Bypass repository"></a>
+  <a href="https://chromewebstore.google.com/detail/nexusmods-bypass/chfghiknjhpcncpcjopglefnckckdlpj"><img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/link-chrome.svg" alt="NexusMods Bypass for Chrome"></a>
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/nexusmods-bypass/"><img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/link-firefox.svg" alt="NexusMods Bypass for Firefox"></a>
+  <a href="https://me.thomast.uk/projects/nexusmods-bypass"><img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/link-peak.svg" alt="NexusMods Bypass peak user data"></a>
+</p>
 
 </td>
 <td width="50%" valign="top">
@@ -53,9 +58,12 @@ only the files that changed between collection revisions. Available for Chrome, 
 Windows toolkit for one-click app installs, game-save and project backups, system cleanup,
 and maintenance. The password vault pairs with the MYLE Passwords browser extension.
 
-`Tauri 2` `Svelte 5` `TypeScript` `Rust` · [**v13.1.8**](https://github.com/thomasthanos/MYLE/releases/tag/v13.1.8)
+`Tauri 2` `Svelte 5` `TypeScript` `Rust` <a href="https://github.com/thomasthanos/MYLE/releases/tag/v13.1.8"><img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/link-myle-release.svg" alt="Release v13.1.8" align="middle"></a>
 
-[→ View repository](https://github.com/thomasthanos/MYLE) · [MYLE Passwords](https://chromewebstore.google.com/detail/myle-passwords/mifjffbnaeeljjfboiglbcoaokgdilca)
+<p>
+  <a href="https://github.com/thomasthanos/MYLE"><img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/link-repository.svg" alt="View MYLE repository"></a>
+  <a href="https://chromewebstore.google.com/detail/myle-passwords/mifjffbnaeeljjfboiglbcoaokgdilca"><img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/link-myle-passwords.svg" alt="MYLE Passwords for Chrome"></a>
+</p>
 
 </td>
 </tr>
@@ -69,9 +77,12 @@ and maintenance. The password vault pairs with the MYLE Passwords browser extens
 Tracks watched episodes, resumes playback at the saved timestamp, and keeps a searchable
 library with optional sync. Available for desktop browsers and iPhone Safari.
 
-`JavaScript` `Manifest V3` `Swift` · [**v8.4.2**](https://github.com/thomasthanos/An1me-Tracker/releases/tag/tracker-v8.4.2)
+`JavaScript` `Manifest V3` `Swift` <a href="https://github.com/thomasthanos/An1me-Tracker/releases/tag/tracker-v8.4.2"><img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/link-tracker-release.svg" alt="Release v8.4.2" align="middle"></a>
 
-[→ View repository](https://github.com/thomasthanos/An1me-Tracker) · [Chrome](https://chromewebstore.google.com/detail/an1meto-tracker/gilapmpjgicjledlmpgiakofhodfifbl)
+<p>
+  <a href="https://github.com/thomasthanos/An1me-Tracker"><img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/link-repository.svg" alt="View An1me Tracker repository"></a>
+  <a href="https://chromewebstore.google.com/detail/an1meto-tracker/gilapmpjgicjledlmpgiakofhodfifbl"><img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/link-chrome.svg" alt="An1me Tracker for Chrome"></a>
+</p>
 
 </td>
 <td width="50%" valign="top">
@@ -83,39 +94,11 @@ library with optional sync. Available for desktop browsers and iPhone Safari.
 Turns a Discord export into a self-contained, offline HTML archive with message search, charts,
 and a word cloud. Now you can finally find the nonsense you typed at 3am in 2021.
 
-`Python` `HTML` `JavaScript` · [**v4.0.4**](https://github.com/thomasthanos/discord_package_viewer/releases/tag/4.0.4)
+`Python` `HTML` `JavaScript` <a href="https://github.com/thomasthanos/discord_package_viewer/releases/tag/4.0.4"><img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/link-discord-release.svg" alt="Release v4.0.4" align="middle"></a>
 
-[→ View repository](https://github.com/thomasthanos/discord_package_viewer)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/proj-steam.svg?v=20261020" width="40" alt="">
-
-**Steam Idler**
-
-Achievement manager and game idler. For the achievements you earned emotionally but never quite
-managed technically.
-
-`TypeScript` `Electron` · [**v3.0.5**](https://github.com/thomasthanos/steam-idler/releases/tag/v3.0.5)
-
-[→ View repository](https://github.com/thomasthanos/steam-idler)
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/proj-gta.svg?v=20261219" width="40" alt="">
-
-**GTA Academy**
-
-A vehicle durability wiki for GTA V, built from in-game testing. Look up vehicles and compare
-their resistance to different types of damage.
-
-`HTML` `CSS` `JavaScript`
-
-[→ View project](https://me.thomast.uk/projects/gta-academy)
+<p>
+  <a href="https://github.com/thomasthanos/discord_package_viewer"><img src="https://raw.githubusercontent.com/thomasthanos/thomasthanos/assets/.github/assets/link-repository.svg" alt="View Discord Package Viewer repository"></a>
+</p>
 
 </td>
 </tr>
